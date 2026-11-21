@@ -18,7 +18,7 @@
 var SPREADSHEET_ID = "1YRcdombnFBwFFF4YWihYbJNY1nVX6Apcuf4EoSLM584";
 
 // Leads are collected on this tab inside that spreadsheet.
-var LEAD_SHEET_NAME = "Leads";
+var LEAD_SHEET_NAME = "25 November";
 
 function doPost(e) {
   try {
