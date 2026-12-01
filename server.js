@@ -1,0 +1,19 @@
+const express = require("express");
+const path = require("path");
+
+const app = express();
+const PORT = Number(process.env.PORT) || 3000;
+
+app.use(express.static(__dirname));
+
+app.get("/number-quest-masterclass", (_req, res) => {
+  res.sendFile(path.join(__dirname, "index.html"));
+});
+
+app.get("/thank-you", (_req, res) => {
+  res.sendFile(path.join(__dirname, "thank-you.html"));
+});
+
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Server running on http://0.0.0.0:${PORT}`);
+});

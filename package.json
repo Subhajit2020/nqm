@@ -1,0 +1,16 @@
+{
+  "name": "number-quest-masterclass",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Number Quest Masterclass static landing page and funnel",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js",
+    "lint": "node --check server.js && node --check assets/script.js && node --check tannustack/script.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
