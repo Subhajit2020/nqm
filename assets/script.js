@@ -4,7 +4,7 @@
 const GOOGLE_SHEET_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbyWpYsf5iWaqw3_CBUGF91jfSP6cXbCcT3tYg1G1nK0eePqv0Brhxbmp9OGyG3hutmg/exec";
 
 // Target masterclass date — Wednesday, 16th December 2026 at 7:30 PM IST
-const MASTERCLASS_DATE = new Date("2026-12-16T19:30:00+05:30");
+const MASTERCLASS_DATE = new Date("2026-12-23T19:30:00+05:30");
 
 // ============================================================
 // FOOTER YEAR
