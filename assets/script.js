@@ -3,8 +3,8 @@
 // ============================================================
 const GOOGLE_SHEET_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbxFsmtv98G3VQz7Msn-aqUg2pOY3Ks37vjw5TWO0XJr8cJ5tvU3Wh5h0GRlk8CZvCy6/exec";
 
-// Target masterclass date — Saturday, 2nd January 2027 at 7:30 PM IST
-const MASTERCLASS_DATE = new Date("2027-01-02T19:30:00+05:30");
+// Target masterclass date — Wednesday, 6th January 2027 at 7:30 PM IST
+const MASTERCLASS_DATE = new Date("2027-01-06T19:30:00+05:30");
 
 // ============================================================
 // FOOTER YEAR
